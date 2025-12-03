@@ -1,0 +1,7 @@
+aiogram
+
+python-dotenv
+aiofiles
+apscheduler
+psycopg2-binary
+sqlalchemy
